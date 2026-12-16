@@ -1,0 +1,8 @@
+[package]
+name = "Yonake"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.8"
+raylib = "6.0.0"
